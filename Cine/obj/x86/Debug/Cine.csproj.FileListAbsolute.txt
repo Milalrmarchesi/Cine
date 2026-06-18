@@ -1,0 +1,10 @@
+C:\Users\Mila\OneDrive\Documentos\Visual Studio 2010\Projects\Cine\Cine\bin\Debug\Cine.exe
+C:\Users\Mila\OneDrive\Documentos\Visual Studio 2010\Projects\Cine\Cine\bin\Debug\Cine.pdb
+C:\Users\Mila\OneDrive\Documentos\Visual Studio 2010\Projects\Cine\Cine\obj\x86\Debug\Cine.Properties.Resources.resources
+C:\Users\Mila\OneDrive\Documentos\Visual Studio 2010\Projects\Cine\Cine\obj\x86\Debug\Cine.Resumen.resources
+C:\Users\Mila\OneDrive\Documentos\Visual Studio 2010\Projects\Cine\Cine\obj\x86\Debug\Cine.csproj.GenerateResource.Cache
+C:\Users\Mila\OneDrive\Documentos\Visual Studio 2010\Projects\Cine\Cine\obj\x86\Debug\Cine.exe
+C:\Users\Mila\OneDrive\Documentos\Visual Studio 2010\Projects\Cine\Cine\obj\x86\Debug\Cine.pdb
+C:\Users\Mila\OneDrive\Documentos\Visual Studio 2010\Projects\Cine\Cine\obj\x86\Debug\Cine.Cartelera.resources
+C:\Users\Mila\OneDrive\Documentos\Visual Studio 2010\Projects\Cine\Cine\obj\x86\Debug\Cine.csprojResolveAssemblyReference.cache
+C:\Users\Mila\OneDrive\Documentos\Visual Studio 2010\Projects\Cine\Cine\obj\x86\Debug\Cine.Datos.resources
